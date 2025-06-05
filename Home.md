@@ -16,13 +16,6 @@ As we do not collect any data, we do not:
     Store any information about your usage of the extension
     Process your data on any external servers
 
-Browser Permissions
-
-The extension requires the following permissions, which are used exclusively for local functionality:
-
-    Storage permission: Used solely to save your preferences locally in your browser.
-    Downloads permission: Used solely to save processed images to your device.
-
 Local Storage
 
 The extension may store your preferences locally in your browser using standard browser storage APIs. This information never leaves your device and is only used to improve your experience when using the extension.
